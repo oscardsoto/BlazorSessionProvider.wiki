@@ -39,7 +39,7 @@ Use "InteractiveServer" on each page you want to manage your sessions:
 
 ## Content
 
-- Session Keeper
+- [Session Keeper](https://github.com/oscardsoto/BlazorSessionProvider/wiki/Session-Keeper)
 - Session Provider
 	- Configuration
 	- Events
