@@ -1,3 +1,5 @@
+[SessionKeeper.cs](https://github.com/oscardsoto/BlazorSessionProvider/blob/main/Sessions/SessionKeeper.cs)
+
 The `SessionKeeper` is where all the sessions of your application are stored.
 
 The keeper uses a Singleton in the application that has a `ConcurrentDictionary<string, SessionState>` where the session states of each user are stored. `ConcurrentDictionary` prevents session access issues among users interacting with the application at the same time.
