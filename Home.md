@@ -40,9 +40,9 @@ Use "InteractiveServer" on each page you want to manage your sessions:
 ## Content
 
 - [Session Keeper](https://github.com/oscardsoto/BlazorSessionProvider/wiki/Session-Keeper)
-- Session Provider
-	- Configuration
-	- Events
+- [Session Provider](https://github.com/oscardsoto/BlazorSessionProvider/wiki/Session-Provider)
+	- [Configuration](https://github.com/oscardsoto/BlazorSessionProvider/wiki/Session-Provider#Configuration)
+	- [Events](https://github.com/oscardsoto/BlazorSessionProvider/wiki/Session-Provider#Events)
 - Session State
 - Usage
 - Good practices
