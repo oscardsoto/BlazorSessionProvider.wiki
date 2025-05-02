@@ -47,7 +47,7 @@ Use "InteractiveServer" on each page you want to manage your sessions:
 - [Session Bridge](https://github.com/oscardsoto/BlazorSessionProvider/wiki/Session-Bridge)
 - [Usage](https://github.com/oscardsoto/BlazorSessionProvider/wiki/Usage)
 	- [Good practices](https://github.com/oscardsoto/BlazorSessionProvider/wiki/Usage#Good-practices)
-- [I don't want to use localStorage](https://github.com/oscardsoto/BlazorSessionProvider/wiki/I-dont-want-to-use-localStorage)
+- [I don't want to use localStorage](https://github.com/oscardsoto/BlazorSessionProvider/wiki/I-don't-want-to-use-localStorage)
 
 ## License
 
