@@ -70,3 +70,28 @@ Removing a session this way triggers the `OnSessionEnd` event from the configura
 
 1.   *Do not store large objects in the session!*
 	 The session provider is capable of storing a large number of sessions in RAM. This feature can be compromised if the developers do not check which values are being stored.
+
+2.   *Do not manage sessions in the method `OnInitialized` or `OnInitializedAsync`, because BlazorSessionProvider use JavaScriptInterop to get the key session in the browser.*
+
+```csharp
+protected override async Task OnInitializedAsync()
+{
+	string errorSess = await SESS.GetSession<string>("your_session_name");
+}
+
+/*
+	This will throw the next exception:
+	InvalidOperationException: JavaScript interop calls cannot be issued at this time...
+*/
+```
+
+Manage your sessions inside (or after) `OnAfterRender` or `OnAfterRenderAsync` to avoid this error
+
+```csharp
+protected override async Task OnAfterRenderAsync(bool firstRender)
+{
+	...
+	string goodSess = await SESS.GetSession<string>("your_session_name");
+	...
+}
+```
