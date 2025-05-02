@@ -52,5 +52,3 @@ Use "InteractiveServer" on each page you want to manage your sessions:
 ## License
 
 Licensed under the [MIT](https://github.com/oscardsoto/BlazorSessionProvider/blob/main/LICENSE) license (and it will allways be)
-
-Made with ❤️ by Oscar D. Soto
