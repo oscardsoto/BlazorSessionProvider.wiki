@@ -11,7 +11,7 @@ SESS.CreateNewSession(new KeyValuePair("userId", Guid.NewGuid()));
 SESS.CreateNewSession();
 ```
 
-During this procedure, the session bridge will create a new key to access the session. By default, it stores this key in the browser's `localStorage` , but you can [configure]() where it is stored.
+During this procedure, the session bridge will create a new key to access the session. By default, it stores this key in the browser's `localStorage` , but you can [configure](https://github.com/oscardsoto/BlazorSessionProvider/wiki/I-don't-want-to-use-localStorage) where it is stored.
 
 To ensure that a session is enabled, you can call the `HasSession` method:
 
