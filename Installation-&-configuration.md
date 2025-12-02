@@ -46,7 +46,7 @@ The session provider uses a configuration object, wich includes:
     - However, the following methods **must** be executed while `IHttpContextAccessor` is available:
         - `CreateNewSession`
         - `RemoveSession` — You can call this method outside the context, but if `UseHttpOnlyCookies` is set to `true`, it will not correctly remove the session.
-    - It is important to note that once the `HttpOnly` cookie value is set, `ISessionProvider` must be re-initialized in order to read it. This is done by reloading the application page (a topic covered in []).
+    - It is important to note that once the `HttpOnly` cookie value is set, `ISessionProvider` must be re-initialized in order to read it. This is done by reloading the application page (a topic covered in [the AuthenticationStateProvider tutorial](https://github.com/oscardsoto/BlazorSessionProvider/wiki/BSP-&-AuthenticationStateProvider)).
 - `OnSessionExpired` is the event triggered when a session expires within the application.
 - `OnSessionStart` is the event triggered when a session has just started within the application.
 - `OnSessionEnd` is the event triggered when a session ends within the application.  
